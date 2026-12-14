@@ -1,0 +1,8 @@
+SOTO record head
+date_pt: 2026-12-14
+chain_seq: 54
+head_hash: 3dd00220f9e800d0c02266fda22d34d9c9f44c4a9643b5c21bf2b74600fe28bc
+calls_registered: 5
+rules: ADR-000 sha256 1bd75421d340cc3e4babbbb448d91283d478b3eec96b08eef5f70f2c98bdb8c7
+evidence_log: entries 5 head 528e672ef797300be02de3bec24ba6ca51bad1f16d3f24fd8f5061852988ad1a (https://soto-record.soto-hq.workers.dev/evidence.jsonl)
+verify: https://soto-record.soto-hq.workers.dev/
